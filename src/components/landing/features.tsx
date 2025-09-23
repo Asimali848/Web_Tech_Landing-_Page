@@ -18,7 +18,7 @@ const Features = () => {
               key={index}
               className="rounded-xl border bg-card/50 p-6 backdrop-blur-sm transition-all hover:scale-105 hover:shadow-lg"
             >
-              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-gradient-to-r from-violet-600 to-orange-400">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-gradient-to-r from-blue-600 to-pink-400">
                 <Icon className="text-white" size={24} />
               </div>
               <h3 className="mb-2 font-semibold text-xl">{feature.title}</h3>

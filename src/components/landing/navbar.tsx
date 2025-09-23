@@ -7,21 +7,21 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 
 const Navbar = () => {
   return (
-    <nav className="fixed top-0 z-[2] flex h-16 w-full items-center justify-center border-b bg-background/20 backdrop-blur-sm">
+    <nav className="fixed top-5 z-[2] flex h-16 w-full items-center justify-center">
       <MaxWidthWrapper className="flex items-center justify-between p-3.5">
         <div className="w-[106px]">
           <img src={Logo} alt="logo" className="size-8.5 rounded-md" />
         </div>
-        <div className="hidden items-center justify-center gap-5 md:flex">
-          {["Features", "Benefits", "Demo"].map((item, idx) => (
-            <a href={`#${item.toLowerCase()}`} key={idx}>
+        <div className="hidden items-center justify-center gap-5 md:flex px-10 py-3 rounded-2xl bg-white/60  backdrop-blur">
+          {["Home", "About" ,"Features", "Services", "Benefits"].map((item, idx) => (
+            <a href={`#${item.toLowerCase()}`} key={idx} className="font-semibold">
               {item}
             </a>
           ))}
         </div>
         <div className="hidden items-center justify-center gap-2.5 md:flex">
           <Button size="sm" variant="default">
-            Login
+            Contect Us
           </Button>
           <ModeToggle />
         </div>

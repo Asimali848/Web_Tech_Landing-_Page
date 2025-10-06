@@ -13,9 +13,7 @@ const Why = () => {
               <div className="bg-gradient-to-r from-blue-600 to-pink-500 bg-clip-text font-bold text-4xl text-transparent">
                 87%
               </div>
-              <div className="font-semibold text-green-600 dark:text-green-400">
-                Excellent Match
-              </div>
+              <div className="font-semibold text-green-600 dark:text-green-400">Excellent Match</div>
             </div>
           </div>
           <div className="space-y-3">
@@ -46,10 +44,7 @@ const Why = () => {
           <div className="space-y-4">
             {benefits.map((benefit, index) => (
               <div key={index} className="flex items-center space-x-3">
-                <CheckCircle
-                  className="flex-shrink-0 text-violet-600"
-                  size={20}
-                />
+                <CheckCircle className="flex-shrink-0 text-violet-600" size={20} />
                 <span className="text-lg">{benefit}</span>
               </div>
             ))}

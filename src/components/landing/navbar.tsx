@@ -12,8 +12,8 @@ const Navbar = () => {
         <div className="w-[106px]">
           <img src={Logo} alt="logo" className="size-8.5 rounded-md" />
         </div>
-        <div className="hidden items-center justify-center gap-5 md:flex px-10 py-3 rounded-2xl bg-white/60  backdrop-blur">
-          {["Home", "About" ,"Features", "Services", "Benefits"].map((item, idx) => (
+        <div className="hidden items-center justify-center gap-5 rounded-2xl bg-white/60 px-10 py-3 backdrop-blur md:flex">
+          {["Home", "About", "Features", "Services", "Benefits"].map((item, idx) => (
             <a href={`#${item.toLowerCase()}`} key={idx} className="font-semibold">
               {item}
             </a>

@@ -36,35 +36,23 @@ const Frammer = () => {
   return (
     <div className="relative top-0 left-0 h-full w-full overflow-hidden">
       {/* Video Background */}
-      <video
-        ref={videoRef}
-        autoPlay
-        loop
-        muted
-        playsInline
-        className="top-0 left-0 w-full object-cover -z-10"
-      >
+      <video ref={videoRef} autoPlay loop muted playsInline className="-z-10 top-0 left-0 w-full object-cover">
         <source src={videobg} type="video/mp4" />
       </video>
 
       {/* Clickable div only active 18s - 28s */}
       <div
         onClick={handleClick}
-        className={`absolute w-[55%] h-1/2 my-auto mx-auto inset-0 flex items-center justify-center 
-          ${
-            time >= 18 && time <= 28
-              ? "cursor-pointer"
-              : "pointer-events-none"
-          }`}
+        className={`absolute inset-0 mx-auto my-auto flex h-1/2 w-[55%] items-center justify-center ${
+          time >= 18 && time <= 28 ? "cursor-pointer" : "pointer-events-none"
+        }`}
       >
-        {time >= 18 && time <= 28 && (
-          <p className="text-white text-xl font-semibold"></p>
-        )}
+        {time >= 18 && time <= 28 && <p className="font-semibold text-white text-xl"></p>}
       </div>
 
       {/* Flag on left side */}
       {showFlag && (
-        <div className="absolute top-6/7 left-6 -translate-y-1/2 p-3 bg-white rounded-xl shadow-xl">
+        <div className="-translate-y-1/2 absolute top-6/7 left-6 rounded-xl bg-white p-3 shadow-xl">
           <span role="img" aria-label="flag" className="text-5xl">
             🚩
           </span>
